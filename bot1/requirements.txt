@@ -1,0 +1,11 @@
+arabic-reshaper==3.0.0
+bidi==0.4.2
+jdatetime==4.1.1
+mysql-connector-python==9.1.0
+num2fawords==1.2.3
+pandas==2.2.3
+pillow==11.1.1
+pydub==0.25.1
+python-telegram-bot==21.6
+speechrecognition==3.10.4
+tenacity==9.0.0

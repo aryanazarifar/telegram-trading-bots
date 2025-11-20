@@ -1,0 +1,38 @@
+# Python specifics
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+*.env
+
+# Temporary files from bot processing
+*.ogg
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.tmp
+
+# Logs and databases (if local)
+*.log
+*.db
+*.sqlite
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Other
+node_modules/
+dist/
+build/

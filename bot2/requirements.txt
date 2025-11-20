@@ -1,0 +1,4 @@
+arabic-reshaper==3.0.0
+mysql-connector-python==9.1.0
+num2fawords==1.2.3
+python-telegram-bot==21.6
